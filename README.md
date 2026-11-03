@@ -35,8 +35,8 @@ Designing and developing competition-grade control systems and autonomous routin
 
 ## Technical Focus
 
-**Languages & Tools:** Python, Java, C++, Git, Linux, Docker, CI/CD  
-**Robotics:** FRC, Motion Control, Computer Vision, Embedded Systems, Autonomous Navigation  
+**Languages & Tools:** Python, Java, C++, Git, Linux
+**Robotics:** FRC, Motion Control, Computer Vision, Embedded Systems, Autonomous Navigation
 **Engineering:** System design, debugging, optimization, real-world problem solving
 
 ---
