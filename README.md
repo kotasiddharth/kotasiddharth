@@ -46,6 +46,10 @@ Designing and developing competition-grade control systems and autonomous routin
 - [2026 Robot Code](https://github.com/kotasiddharth/2026-Robot-10913)
 - [Legacy Ranch Robotics](https://github.com/Legacy-Ranch-High-School-Robotics)
 
+## Featured Work
+
+- Researching Liquid Neural Networks for more efficient singular tasks.
+
 ---
 
 ## Connect
