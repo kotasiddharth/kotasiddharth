@@ -2,7 +2,7 @@
 
 # Siddharth Kota
 
-Roboticist • Software Engineer • Builder
+Software Engineer • Builder
 
 </div>
 
